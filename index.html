@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lale Bakery · Sourdough, buns and cakes on Mill Lane</title>
+  <meta name="description" content="A small neighbourhood bakery on Mill Lane. Sourdough, cinnamon buns, celebration cakes and gluten-free cakes to order.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --cream: #fbf5ea;
+      --paper: #fffdf8;
+      --crust: #8a4b25;
+      --ink: #2b1d14;
+      --muted: #6f5b4b;
+      --line: #e8dccb;
+      --sage: #5f7a5a;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--cream); color: var(--ink); font: 400 17px/1.6 Inter, system-ui, sans-serif; }
+    a { color: var(--crust); }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 28px; }
+    header { border-bottom: 1px solid var(--line); background: var(--paper); }
+    header .wrap { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+    .logo { font-family: Fraunces, Georgia, serif; font-weight: 700; font-size: 26px; letter-spacing: -0.01em; color: var(--ink); text-decoration: none; }
+    .logo span { color: var(--crust); }
+    nav a { margin-left: 26px; color: var(--ink); text-decoration: none; font-weight: 500; font-size: 15px; }
+    nav a:hover { color: var(--crust); }
+    .hero { padding: 76px 0 64px; }
+    .hero .wrap { display: grid; grid-template-columns: 1.25fr 1fr; gap: 56px; align-items: center; }
+    .eyebrow { color: var(--sage); font-weight: 600; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; }
+    h1 { font-family: Fraunces, Georgia, serif; font-weight: 700; font-size: 56px; line-height: 1.05; letter-spacing: -0.02em; margin: 12px 0 18px; }
+    .lede { font-size: 19px; color: var(--muted); max-width: 30em; }
+    .btns { margin-top: 28px; display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn { display: inline-block; padding: 13px 22px; border-radius: 6px; font-weight: 600; text-decoration: none; font-size: 15px; }
+    .btn.main { background: var(--crust); color: #fff; }
+    .btn.ghost { border: 1px solid var(--crust); color: var(--crust); }
+    .today { background: var(--paper); border: 1px solid var(--line); border-radius: 10px; padding: 26px 28px; }
+    .today h2 { font-family: Fraunces, Georgia, serif; font-size: 22px; margin: 0 0 4px; }
+    .today p.small { margin: 0 0 14px; color: var(--muted); font-size: 14px; }
+    .today ul { list-style: none; margin: 0; padding: 0; }
+    .today li { display: flex; justify-content: space-between; padding: 9px 0; border-top: 1px dashed var(--line); font-size: 16px; }
+    .today li b { font-weight: 600; }
+    section { padding: 56px 0; }
+    section.alt { background: var(--paper); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    h2.sec { font-family: Fraunces, Georgia, serif; font-size: 34px; letter-spacing: -0.01em; margin: 0 0 8px; }
+    .sub { color: var(--muted); margin: 0 0 30px; }
+    .menu { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .item { background: var(--cream); border: 1px solid var(--line); border-radius: 10px; padding: 20px 22px; }
+    section.alt .item { background: var(--cream); }
+    .item h3 { margin: 0 0 6px; font-size: 18px; display: flex; justify-content: space-between; gap: 12px; }
+    .item h3 span { color: var(--crust); font-weight: 600; white-space: nowrap; }
+    .item p { margin: 0; color: var(--muted); font-size: 15px; }
+    .tag { display: inline-block; margin-top: 10px; font-size: 12px; font-weight: 600; color: var(--sage); border: 1px solid #c9d6c5; border-radius: 99px; padding: 2px 9px; }
+    .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+    .card { background: var(--paper); border: 1px solid var(--line); border-radius: 10px; padding: 26px 28px; }
+    .card h3 { font-family: Fraunces, Georgia, serif; font-size: 22px; margin: 0 0 10px; }
+    table { width: 100%; border-collapse: collapse; font-size: 16px; }
+    td { padding: 8px 0; border-top: 1px dashed var(--line); }
+    td:last-child { text-align: right; font-weight: 500; }
+    footer { padding: 34px 0 60px; color: var(--muted); font-size: 14px; }
+    footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+    @media (max-width: 820px) {
+      .hero .wrap, .cols { grid-template-columns: 1fr; }
+      .menu { grid-template-columns: 1fr; }
+      h1 { font-size: 40px; }
+      nav { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="logo" href="#">Lale <span>Bakery</span></a>
+      <nav>
+        <a href="#menu">Menu</a>
+        <a href="#cakes">Cakes to order</a>
+        <a href="#visit">Visit us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="wrap">
+        <div>
+          <div class="eyebrow">Mill Lane · since 2016</div>
+          <h1>Bread worth getting up early for.</h1>
+          <p class="lede">We bake sourdough, cinnamon buns and a few cakes every morning from 5am. Gluten-free cakes and celebration cakes are made to order.</p>
+          <div class="btns">
+            <a class="btn main" href="#cakes">Order a cake</a>
+            <a class="btn ghost" href="#visit">Opening hours</a>
+          </div>
+        </div>
+        <aside class="today">
+          <h2>On the counter today</h2>
+          <p class="small">Until it runs out, usually by 2pm.</p>
+          <ul>
+            <li><b>Country sourdough</b><span>£5.20</span></li>
+            <li><b>Seeded rye</b><span>£5.60</span></li>
+            <li><b>Cinnamon bun</b><span>£3.40</span></li>
+            <li><b>Cardamom knot</b><span>£3.60</span></li>
+            <li><b>Orange &amp; almond cake (GF), slice</b><span>£4.20</span></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+
+    <section id="menu" class="alt">
+      <div class="wrap">
+        <h2 class="sec">Every day</h2>
+        <p class="sub">Baked on site. Ask at the counter what came out of the oven last.</p>
+        <div class="menu">
+          <div class="item"><h3>Country sourdough <span>£5.20</span></h3><p>48-hour ferment, dark crust. Whole loaf or half.</p></div>
+          <div class="item"><h3>Seeded rye <span>£5.60</span></h3><p>Sunflower, flax and pumpkin seeds. Keeps for five days.</p></div>
+          <div class="item"><h3>Baguette <span>£2.80</span></h3><p>Out of the oven at 7am and again at noon.</p></div>
+          <div class="item"><h3>Cinnamon bun <span>£3.40</span></h3><p>Our most asked-for thing. Sells out on Saturdays.</p></div>
+          <div class="item"><h3>Cardamom knot <span>£3.60</span></h3><p>Swedish style, not too sweet.</p></div>
+          <div class="item"><h3>Orange &amp; almond cake <span>£4.20</span></h3><p>Flourless, by the slice, Friday to Sunday only.</p><span class="tag">Gluten-free</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="cakes">
+      <div class="wrap">
+        <h2 class="sec">Cakes to order</h2>
+        <p class="sub">Birthdays, office treats, weddings. Tell us the date and how many people.</p>
+        <div class="cols">
+          <div class="card">
+            <h3>Celebration cakes</h3>
+            <p>Sponge or chocolate, 6 inch (serves 8) from £32, 8 inch (serves 14) from £48. Please order at least 3 days ahead. Writing on top is free.</p>
+            <p>Cupcakes for groups: we take orders for 24 or more, at least 5 days ahead. Every large order is confirmed by a person, because it depends on what is already booked that week.</p>
+          </div>
+          <div class="card">
+            <h3>Gluten-free</h3>
+            <p>Our gluten-free cakes are flourless (orange &amp; almond, chocolate &amp; hazelnut). Whole cakes need 48 hours' notice. Slices are on the counter Friday to Sunday.</p>
+            <p>We bake gluten-free cakes in the same kitchen as wheat bread, on separate trays. They are not suitable for people with coeliac disease.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" class="alt">
+      <div class="wrap cols">
+        <div class="card">
+          <h3>Opening hours</h3>
+          <table>
+            <tr><td>Tuesday to Friday</td><td>7:00 – 17:00</td></tr>
+            <tr><td>Saturday</td><td>8:00 – 16:00</td></tr>
+            <tr><td>Sunday</td><td>9:00 – 14:00</td></tr>
+            <tr><td>Monday</td><td>Closed</td></tr>
+          </table>
+        </div>
+        <div class="card">
+          <h3>Find us</h3>
+          <p>12 Mill Lane, next to the post office. Card and cash. Two bike racks out front, no parking on the lane.</p>
+          <p>We deliver cake orders within 3 miles for £6. Bread is shop only.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© Lale Bakery, 12 Mill Lane</span>
+      <span>A demo bakery website used in Pinlyx tutorials. Not a real shop.</span>
+    </div>
+  </footer>
+</body>
+</html>
